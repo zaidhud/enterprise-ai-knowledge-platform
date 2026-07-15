@@ -62,3 +62,12 @@ coverage/
 # Local application data
 data/
 uploads/
+storage/*
+!storage/.gitkeep
+!storage/documents/
+storage/documents/*
+!storage/documents/.gitkeep
+
+# Uploaded knowledge documents
+applications/api/storage/documents/*
+!applications/api/storage/documents/.gitkeep

@@ -20,7 +20,7 @@ def test_health_endpoint() -> None:
     assert response.status_code == 200
     assert body["status"] == "healthy"
     assert body["service"] == "Enterprise AI Knowledge Platform"
-    assert body["version"] == "0.1.0"
+    assert body["version"] == "0.2.0"
 
 
 def test_readiness_endpoint() -> None:
