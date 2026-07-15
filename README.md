@@ -59,3 +59,30 @@ diagrams/
 scripts/
 monitoring/
 .github/workflows/
+
+## Document ingestion
+
+The API supports document uploads through
+`POST /api/v1/documents/upload`.
+
+Supported formats:
+
+- PDF
+- Microsoft Word DOCX
+- Plain text
+- Markdown
+
+The ingestion service:
+
+1. Validates the document extension and size.
+2. Generates a unique internal filename.
+3. Streams the upload into local document storage.
+4. Calculates a SHA-256 checksum.
+5. Selects the appropriate text extractor.
+6. Normalises the extracted text.
+7. Returns document metadata and a text preview.
+
+Uploaded documents are excluded from version control.
+
+Scanned image-only PDF documents are not currently supported because they
+require an OCR processing stage.

@@ -15,6 +15,9 @@ RUN pip install --no-cache-dir --upgrade pip \
 
 COPY app ./app
 
+RUN mkdir -p /app/storage/documents \
+    && chown -R appuser:appgroup /app/storage
+
 USER appuser
 
 EXPOSE 8000

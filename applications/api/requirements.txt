@@ -2,3 +2,5 @@ fastapi
 pydantic-settings
 python-multipart
 uvicorn[standard]
+pypdf
+python-docx
